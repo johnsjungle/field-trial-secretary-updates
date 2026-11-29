@@ -2,7 +2,7 @@
 
 This release adds controlled stake corrections after the preliminary draw and improves tie and ribbon paperwork.
 
-Windows and Ubuntu installers are available. Mac installers are pending until the Apple developer account agreement is signed and notarization succeeds.
+Available for Windows, Apple Silicon Mac, Intel Mac, and Ubuntu. Both Mac installers are signed and notarized.
 
 - Changing a drawn hound's stake in **Trial Entries** now offers to update the preliminary draw at the same time. **Preliminary Draw > Correct stake…** provides the same action. The destination can be another eligible stake, including a new breed/stake group when none was drawn yet.
 - The correction moves only that hound into a new preliminary course. It clears scores and outcomes in the source course, keeps other courses and their blanket colors, records the change in the draw audit, and prompts the secretary to review the course, blankets, scores, and printed sheets. It stops when the affected stake already has finals or runoff work, or when BIF/BIE work would be affected.

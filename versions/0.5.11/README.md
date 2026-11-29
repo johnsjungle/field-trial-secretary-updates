@@ -7,9 +7,9 @@ Use **Admin > Updates & Versions** to update. HALO backs up and preserves the lo
 Installers are available from the [v0.5.11 release](https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v0.5.11):
 
 - Windows: extract the portable ZIP and run **Start HALO.vbs**.
+- Apple Silicon Mac: use the **arm64** DMG.
+- Intel Mac: use the **x86_64** DMG.
 - Ubuntu: install the **amd64.deb** or make the **x86_64.AppImage** executable and run it.
-
-Mac installers are pending because Apple rejected notarization while the developer account has an unsigned or expired agreement. Mac users should remain on v0.5.10 until notarized v0.5.11 installers are added.
 
 After correcting a stake, review the affected preliminary course and reprint its record sheets. The correction clears scores in the source course so they can be entered under the correct stake. It does not automatically repair an already broken link in a completed trial.
 
