@@ -2,6 +2,41 @@
   "schemaVersion": 1,
   "versions": [
     {
+      "version": "0.5.12",
+      "date": "2026-11-29",
+      "channel": "stable",
+      "status": "available",
+      "summary": "Fixes Windows draw-sheet printing and prevents duplicate tie-plus-BOB runoffs when two stakes in one breed tie for first.",
+      "releaseUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v0.5.12",
+      "downloads": {
+        "windows": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/Field-Trial-Secretary-0.5.12-portable-20261129-202902.zip",
+        "appleSilicon": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/Field-Trial-Secretary-0.5.12-macOS-arm64.dmg",
+        "intel": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/Field-Trial-Secretary-0.5.12-macOS-x86_64.dmg",
+        "linuxAppImage": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/HALO-0.5.12-x86_64.AppImage",
+        "linuxDeb": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/HALO-0.5.12-Ubuntu-amd64.deb"
+      },
+      "readmeUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/blob/main/versions/0.5.12/README.md",
+      "notesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/blob/main/versions/0.5.12/RELEASE_NOTES.md",
+      "updates": {
+        "windows": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/Field-Trial-Secretary-0.5.12-portable-20261129-202902.zip",
+          "sha256": "7147dc70efb8a7243c80377050aa8241199f81ba04fd135bac6014c1419216c1"
+        },
+        "appleSilicon": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/Field-Trial-Secretary-0.5.12-macOS-arm64.dmg",
+          "sha256": "3be1c5bd8b4e2f01252e634dbdcc25ae247a56e3cac20c32c8c943ba41f57f22"
+        },
+        "intel": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/Field-Trial-Secretary-0.5.12-macOS-x86_64.dmg",
+          "sha256": "51140b9c5ce76796b13ca6f16182d3af4bb2778e6e2a8f643317a9a787b10903"
+        },
+        "linuxAppImage": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.12/HALO-0.5.12-x86_64.AppImage",
+          "sha256": "4bb07a3d7ac5f1f65618ba230aa51a07699512aa2d14149c39f46036e0aa209e"
+        }
+      }
+    },
+    {
       "version": "0.5.11",
       "date": "2026-11-28",
       "channel": "stable",
@@ -826,5 +861,5 @@
     }
   ],
   "releasesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases",
-  "generatedAt": "2026-11-28"
+  "generatedAt": "2026-11-29"
 }
