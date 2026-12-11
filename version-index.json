@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "versions": [
     {
+      "version": "0.5.13",
+      "date": "2026-12-10",
+      "channel": "stable",
+      "status": "available",
+      "summary": "Adds editable Jotform email field mapping, form-body trial dates, correct AKC Specials and JC/QC routing, and stake validation before import.",
+      "releaseUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v0.5.13",
+      "downloads": {
+        "windows": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.13/Field-Trial-Secretary-0.5.13-portable-20261210-233850.zip"
+      },
+      "readmeUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/blob/main/versions/0.5.13/README.md",
+      "notesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/blob/main/versions/0.5.13/RELEASE_NOTES.md",
+      "updates": {
+        "windows": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v0.5.13/Field-Trial-Secretary-0.5.13-portable-20261210-233850.zip",
+          "sha256": "cf2b9b5831f67b6167c63905b571fe7c5a41413bc1ab95d215b04bc034c37197"
+        }
+      }
+    },
+    {
       "version": "0.5.12",
       "date": "2026-11-29",
       "channel": "stable",
