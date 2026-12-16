@@ -1,0 +1,5 @@
+28685e9b03e4843b0de388fa1c8b49e6931e4d4668012a676685201e4ab64a24  Field-Trial-Secretary-2026.12.15-macOS-arm64.dmg
+eb90109d0ab98b7bdaa4224a4fce1c241de033cfcc9cf5cfaf5debb40b6726d8  Field-Trial-Secretary-2026.12.15-macOS-x86_64.dmg
+8e4fa1205916ee4f44c1d40ba8c0f35a41dbb4edf24ff30e81d55fc75ebd19dc  Field-Trial-Secretary-2026.12.15-portable-20261216-015127.zip
+e9edb6a19724984c16c27db16d5c0138cfc7a9662ce75968dcde58cf254acc6e  HALO-2026.12.15-Ubuntu-amd64.deb
+3f4117b5442b73b7c5facc45970e1af507e4532c6a0e5a7b68b04bc3d73245f3  HALO-2026.12.15-x86_64.AppImage
