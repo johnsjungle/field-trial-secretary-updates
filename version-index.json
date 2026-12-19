@@ -2,6 +2,22 @@
   "schemaVersion": 1,
   "versions": [
     {
+      "version": "2026.12.21.2",
+      "date": "2026-12-21",
+      "channel": "stable",
+      "status": "available",
+      "summary": "Windows patch: adds a Remove button for obsolete signed JC/QC forms without changing the test entry.",
+      "releaseUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v2026.12.21.2",
+      "downloads": {
+        "windows": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.2/Field-Trial-Secretary-2026.12.21.2-portable-20261219-193233.zip"
+      },
+      "readmeUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/blob/main/versions/2026.12.21.2/README.md",
+      "notesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/blob/main/versions/2026.12.21.2/RELEASE_NOTES.md",
+      "updates": {
+        "windows": { "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.2/Field-Trial-Secretary-2026.12.21.2-portable-20261219-193233.zip", "sha256": "72dcbcee9880f9497d41ca23acd388ae453901667293483d84395234a1f13851" }
+      }
+    },
+    {
       "version": "2026.12.21.1",
       "date": "2026-12-21",
       "channel": "stable",
