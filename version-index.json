@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "versions": [
     {
+      "version": "2026.12.21.18",
+      "date": "2026-12-24",
+      "channel": "stable",
+      "status": "available",
+      "summary": "Adds the landscape daily quick count report and publishes native Apple-Silicon packaging through the validated independent workflow.",
+      "releaseUrl": "https://github.com/johnsjungle/field-trial-secretary/releases/tag/v2026.12.21.18",
+      "downloads": {
+        "windows": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/Field-Trial-Secretary-2026.12.21.18-portable-20261224-200600.zip",
+        "appleSilicon": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/Field-Trial-Secretary-2026.12.21.18-macOS-arm64.dmg",
+        "intel": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/Field-Trial-Secretary-2026.12.21.18-macOS-x86_64.dmg",
+        "linuxAppImage": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/HALO-2026.12.21.18-x86_64.AppImage",
+        "linuxDeb": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/HALO-2026.12.21.18-Ubuntu-amd64.deb"
+      },
+      "readmeUrl": "https://github.com/johnsjungle/field-trial-secretary/releases/tag/v2026.12.21.18",
+      "notesUrl": "https://github.com/johnsjungle/field-trial-secretary/releases/tag/v2026.12.21.18",
+      "updates": {
+        "windows": { "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/Field-Trial-Secretary-2026.12.21.18-portable-20261224-200600.zip", "sha256": "99daedf93c9ecdbdf81ed064288c3e751261254b910f7e25f2f3ab4f1534bd13" },
+        "appleSilicon": { "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/Field-Trial-Secretary-2026.12.21.18-macOS-arm64.dmg", "sha256": "18d005aaf2900f70b29f401da4befd6e0349baf6cc56ca277f2a414222e9ab83" },
+        "intel": { "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/Field-Trial-Secretary-2026.12.21.18-macOS-x86_64.dmg", "sha256": "316911dbf60b1c096224cf2316f2e3047382a9c7d1acd60f01f581d25834feef" },
+        "linuxAppImage": { "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/HALO-2026.12.21.18-x86_64.AppImage", "sha256": "951e13bfecc1694e1a8073c3f56593deaa60fe06e9a9c3a8b8c96b295ca95d7b" },
+        "linuxDeb": { "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.21.18/HALO-2026.12.21.18-Ubuntu-amd64.deb", "sha256": "87d449145be4813b133bcefa0a0b0fea01d211513aaeac86e4c0bdd9bc539e79" }
+      }
+    },
+    {
       "version": "2026.12.21.10",
       "date": "2026-12-24",
       "channel": "stable",
