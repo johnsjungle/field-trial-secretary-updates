@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "versions": [
     {
+      "version": "2026.12.21.10",
+      "date": "2026-12-24",
+      "channel": "stable",
+      "status": "available",
+      "summary": "Adds the landscape daily quick count report and stabilizes macOS release signing.",
+      "releaseUrl": "https://github.com/johnsjungle/field-trial-secretary/releases/tag/v2026.12.21.10",
+      "downloads": {
+        "windows": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/Field-Trial-Secretary-2026.12.21.10-portable-20261224-182129.zip",
+        "intel": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/Field-Trial-Secretary-2026.12.21.10-macOS-x86_64.dmg",
+        "linuxAppImage": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/HALO-2026.12.21.10-x86_64.AppImage",
+        "linuxDeb": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/HALO-2026.12.21.10-Ubuntu-amd64.deb"
+      },
+      "readmeUrl": "https://github.com/johnsjungle/field-trial-secretary/releases/tag/v2026.12.21.10",
+      "notesUrl": "https://github.com/johnsjungle/field-trial-secretary/releases/tag/v2026.12.21.10",
+      "updates": {
+        "windows": { "url": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/Field-Trial-Secretary-2026.12.21.10-portable-20261224-182129.zip", "sha256": "e89bb320f5ea2ad3e8a9f1d364742de382bb01c98613aa3af5c57da97cf761e8" },
+        "intel": { "url": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/Field-Trial-Secretary-2026.12.21.10-macOS-x86_64.dmg", "sha256": "d195866f8b3781dd52420dfd82452a2cfd8dee3c32b591bfd66958871a6fc1c8" },
+        "linuxAppImage": { "url": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/HALO-2026.12.21.10-x86_64.AppImage", "sha256": "e1c24eec9b6f0a2582c5c4150faef3b4b3c7f7d62ffb7e01b4961f7c7556302c" },
+        "linuxDeb": { "url": "https://github.com/johnsjungle/field-trial-secretary/releases/download/v2026.12.21.10/HALO-2026.12.21.10-Ubuntu-amd64.deb", "sha256": "a4d37edacc0c78010e7e5e2e6fb59440befa94775c9aff0b84ba0392dd600f42" }
+      }
+    },
+    {
       "version": "2026.12.21.4",
       "date": "2026-12-21",
       "channel": "stable",
@@ -1203,5 +1225,5 @@
     }
   ],
   "releasesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases",
-  "generatedAt": "2026-12-15"
+  "generatedAt": "2026-12-24"
 }
