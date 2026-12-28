@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "versions": [
     {
+      "version": "2026.12.28.2",
+      "date": "2026-12-28",
+      "summary": "Correct hound identities in a single trial while keeping scores and draws. Create one QR code for selected trial contacts. Includes a macOS updater fix.",
+      "channel": "stable",
+      "status": "available",
+      "downloads": {
+        "windows": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/Field-Trial-Secretary-2026.12.28.2-portable-20261228-184056.zip",
+        "intel": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/Field-Trial-Secretary-2026.12.28.2-macOS-x86_64.dmg",
+        "appleSilicon": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/Field-Trial-Secretary-2026.12.28.2-macOS-arm64.dmg",
+        "linuxDeb": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/HALO-2026.12.28.2-Ubuntu-amd64.deb",
+        "linuxAppImage": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/HALO-2026.12.28.2-x86_64.AppImage"
+      },
+      "updates": {
+        "windows": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/Field-Trial-Secretary-2026.12.28.2-portable-20261228-184056.zip",
+          "sha256": "9f1b12d546819cf1e9413119c3b50c02660e5a71cec6d00934959e5745a25223"
+        },
+        "intel": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/Field-Trial-Secretary-2026.12.28.2-macOS-x86_64.dmg",
+          "sha256": "b104330d9ff4afec3861d253afdf66dcaaba7abfce99dfd3133767f686f4ccc1"
+        },
+        "appleSilicon": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/Field-Trial-Secretary-2026.12.28.2-macOS-arm64.dmg",
+          "sha256": "0ddf5ccdf345635378f83103a6752ae8fa944d81d8d85b66cdc9f6774f41cd39"
+        },
+        "linuxDeb": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/HALO-2026.12.28.2-Ubuntu-amd64.deb",
+          "sha256": "e1cf6d992bfae43b1384b2c0b41ba7215fa823010a0bdb36045b7f605b6f64c5"
+        },
+        "linuxAppImage": {
+          "url": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/download/v2026.12.28.2/HALO-2026.12.28.2-x86_64.AppImage",
+          "sha256": "11da89b7c865ad32ccf8743fa775eec761ece2fd1e96bd2fbec8e4ae17e56e96"
+        }
+      },
+      "releaseUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v2026.12.28.2",
+      "notesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v2026.12.28.2",
+      "readmeUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases/tag/v2026.12.28.2"
+    },
+    {
       "version": "2026.12.28.1",
       "date": "2026-12-28",
       "summary": "Track cancellations and refunds across trials, select a full day of entries, copy daily contact lists, correct BOB and tie lineups after forfeits, attach signed runoff sheets and flag invalid import codes.",
@@ -1413,5 +1452,5 @@
     }
   ],
   "releasesUrl": "https://github.com/johnsjungle/field-trial-secretary-updates/releases",
-  "generatedAt": "2026-12-28T12:48:03Z"
+  "generatedAt": "2026-12-28T18:48:31Z"
 }
